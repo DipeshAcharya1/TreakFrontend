@@ -3,11 +3,11 @@ import api from '../services/api';
 
 const AuthContext = createContext();
 
-export const useAuth = () => {
+// Authentication context for managing user state and auth operations`nexport const useAuth = () => {
   return useContext(AuthContext);
 };
 
-export const AuthProvider = ({ children }) => {
+// Authentication context for managing user state and auth operations`nexport const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
 
