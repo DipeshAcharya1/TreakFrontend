@@ -90,3 +90,5 @@ const Navbar = () => {
 };
 
 export default Navbar;
+
+// Enhanced with navigation items and responsive menu
