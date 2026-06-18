@@ -23,3 +23,5 @@ const Modal = ({ isOpen, onClose, title, children }) => {
 };
 
 export default Modal;
+
+// Reusable modal component with booking form
