@@ -388,3 +388,5 @@ const TrekDetails = () => {
 };
 
 export default TrekDetails;
+
+// Detailed trek information and booking integration
