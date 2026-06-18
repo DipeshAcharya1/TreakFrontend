@@ -114,3 +114,5 @@ const TrekList = () => {
 };
 
 export default TrekList;
+
+// Trek listing with filters and search functionality
