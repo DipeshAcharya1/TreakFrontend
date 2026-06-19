@@ -61,3 +61,5 @@ const About = () => {
 };
 
 export default About;
+
+// About page with company information
