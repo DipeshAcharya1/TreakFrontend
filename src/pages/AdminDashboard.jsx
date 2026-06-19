@@ -782,3 +782,5 @@ const AdminDashboard = () => {
 };
 
 export default AdminDashboard;
+
+// Admin dashboard for trek and booking management
