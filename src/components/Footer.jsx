@@ -49,3 +49,5 @@ const Footer = () => {
 };
 
 export default Footer;
+
+// Footer component with links and social media
